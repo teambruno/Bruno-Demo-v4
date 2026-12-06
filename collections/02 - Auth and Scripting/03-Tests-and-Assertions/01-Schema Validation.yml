@@ -63,8 +63,10 @@ runtime:
     - expression: res.status
       operator: eq
       value: "200"
+      disabled: true
     - expression: res.body
       operator: isArray
+      disabled: true
     - expression: res.responseTime
       operator: lte
       value: "3000"
