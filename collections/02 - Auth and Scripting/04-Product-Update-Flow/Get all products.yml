@@ -2,6 +2,8 @@ info:
   name: Get all products
   type: http
   seq: 1
+  tags:
+    - smoke
 
 http:
   method: GET
